@@ -1,0 +1,21 @@
+# Proyek sintesis FPGA (pemilik: Ardian) untuk laporan resource dan Fmax.
+# Pin mapping sengaja tidak dibuat: tim memakai emulator DESim, bukan board fisik.
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSEMA5F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY fpga_top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
+
+# Paket harus dibaca sebelum modul yang memakainya
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/cnn_params_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/datapath/mac_int8.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/datapath/conv3x3.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/datapath/relu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/datapath/maxpool2x2.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/control/ctrl_fsm.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/control/fc_layer.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/control/argmax.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../src/control/top.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../fpga_top.sv
+set_global_assignment -name SEARCH_PATH ../gen
+set_global_assignment -name SDC_FILE ../fpga_top.sdc
