@@ -1,0 +1,67 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/ardian/aplikasi-sistem-digital/librelane/runs/RUN_2026-12-26_21-16-48/tmp/4c4c280f54414d51aea0c0a80849a031.lib ",
+   "modules": {
+      "\\top": {
+         "num_wires":         2910,
+         "num_wire_bits":     3684,
+         "num_pub_wires":     96,
+         "num_pub_wire_bits": 726,
+         "num_ports":         7,
+         "num_port_bits":     17,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3521,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 581,
+            "$_AND_": 26,
+            "$_DFFE_PP_": 584,
+            "$_DFF_P_": 6,
+            "$_MUX_": 751,
+            "$_NAND_": 40,
+            "$_NOR_": 85,
+            "$_NOT_": 642,
+            "$_ORNOT_": 93,
+            "$_OR_": 309,
+            "$_SDFFE_PP0N_": 4,
+            "$_SDFFE_PP0P_": 76,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 67,
+            "$_XOR_": 253
+         }
+      }
+   },
+      "design": {
+         "num_wires":         2910,
+         "num_wire_bits":     3684,
+         "num_pub_wires":     96,
+         "num_pub_wire_bits": 726,
+         "num_ports":         7,
+         "num_port_bits":     17,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3521,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 581,
+            "$_AND_": 26,
+            "$_DFFE_PP_": 584,
+            "$_DFF_P_": 6,
+            "$_MUX_": 751,
+            "$_NAND_": 40,
+            "$_NOR_": 85,
+            "$_NOT_": 642,
+            "$_ORNOT_": 93,
+            "$_OR_": 309,
+            "$_SDFFE_PP0N_": 4,
+            "$_SDFFE_PP0P_": 76,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 67,
+            "$_XOR_": 253
+         }
+      }
+}
+

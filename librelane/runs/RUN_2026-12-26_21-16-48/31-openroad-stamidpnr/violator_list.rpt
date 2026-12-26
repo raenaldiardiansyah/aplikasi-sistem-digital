@@ -1,0 +1,41 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold reg-reg] _5184_/Q -> _5144_/D : -0.150309
+[hold reg-reg] _5195_/Q -> _5198_/D : -0.141133
+[hold reg-reg] _5172_/Q -> _5132_/D : -0.103559
+[hold reg-reg] _5196_/Q -> _5155_/D : -0.100397
+[hold reg-reg] _5175_/Q -> _5135_/D : -0.067435
+[hold reg-reg] _5196_/Q -> _5154_/D : -0.065675
+[hold reg-reg] _5177_/Q -> _5137_/D : -0.061701
+[hold reg-reg] _5164_/Q -> _5124_/D : -0.057918
+[hold reg-reg] _5163_/Q -> _5123_/D : -0.052785
+[hold reg-reg] _5178_/Q -> _5138_/D : -0.051589
+[hold reg-reg] _5183_/Q -> _5143_/D : -0.049320
+[hold reg-reg] _5176_/Q -> _5136_/D : -0.048808
+[hold reg-reg] _5166_/Q -> _5126_/D : -0.047491
+[hold reg-reg] _5162_/Q -> _5122_/D : -0.045803
+[hold reg-reg] _5182_/Q -> _5142_/D : -0.043614
+[hold reg-reg] _5174_/Q -> _5134_/D : -0.043455
+[hold reg-reg] _5165_/Q -> _5125_/D : -0.040751
+[hold reg-reg] _5196_/Q -> _5199_/D : -0.027464
+[hold reg-reg] _5167_/Q -> _5127_/D : -0.027016
+[hold reg-reg] _5170_/Q -> _5130_/D : -0.024119
+[hold reg-reg] _5173_/Q -> _5133_/D : -0.013812
+[hold reg-reg] _5186_/Q -> _4526_/D : -0.005825
+[hold reg-reg] _5186_/Q -> _4534_/D : -0.005740
+[hold reg-reg] _5186_/Q -> _4566_/D : -0.005547
+[hold reg-reg] _5186_/Q -> _4558_/D : -0.005389
+[hold reg-reg] _5186_/Q -> _4582_/D : -0.004722
+[hold reg-reg] _5186_/Q -> _4542_/D : -0.004485
+[hold reg-reg] _5186_/Q -> _4574_/D : -0.004401
+[hold reg-reg] _5186_/Q -> _4550_/D : -0.004130
+[hold reg-reg] _5171_/Q -> _5131_/D : -0.002014
+[hold reg-reg] _5168_/Q -> _5128_/D : -0.000650
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 31
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: -0.150309
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 31
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 14.468848
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0

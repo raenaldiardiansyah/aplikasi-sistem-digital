@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/ardian/aplikasi-sistem-digital/librelane/runs/RUN_2026-12-26_21-16-48/35-openroad-cts/or_metrics_out.json /nix/store/77wvcpiq8m6hkbp0bl6hdimqfagqqz3x-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/cts.tcl
